@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSustentável - Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>Meça a eficiência ecológica da sua produção</p>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Dados da Propriedade</h2>
+            <form id="calc-form">
+                <label for="area">Tamanho da Área (em hectares):</label>
+                <input type="number" id="area" required min="1" placeholder="Ex: 50">
+
+                <label for="irrigacao">Sistema de Irrigação atual:</label>
+                <select id="irrigacao">
+                    <option value="aspersao">Aspersão Comum (Convencional)</option>
+                    <option value="gotejamento">Gotejamento (Eficiente)</option>
+                    <option value="sulco">Inundação/Sulco (Alto Consumo)</option>
+                </select>
+
+                <button type="submit">Calcular Impacto</button>
+            </form>
+        </section>
+
+        <section id="resultado" class="result-section hidden">
+            <h2>Diagnóstico Sustentável</h2>
+            <div id="feedback-texto"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

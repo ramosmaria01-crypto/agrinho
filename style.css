@@ -1,0 +1,79 @@
+/* Configurações Gerais */
+:root {
+    --verde-principal: #2E7D32;
+    --verde-claro: #A5D6A7;
+    --cor-fundo: #F5F5F0;
+    --cor-texto: #333333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: var(--verde-principal);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Formulários */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, button {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    background-color: var(--verde-principal);
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #1B5E20;
+}
+
+/* Resultados */
+.hidden {
+    display: none;
+}
+
+.result-section {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #E8F5E9;
+    border-left: 5px solid var(--verde-principal);
+    border-radius: 4px;
+}
